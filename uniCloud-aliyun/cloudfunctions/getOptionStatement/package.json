@@ -1,0 +1,7 @@
+{
+  "name": "getOptionStatement",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

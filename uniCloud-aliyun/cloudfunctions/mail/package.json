@@ -1,0 +1,9 @@
+{
+  "name": "mail",
+  "dependencies": {
+    "nodemailer": "^7.0.3"
+  },
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}
